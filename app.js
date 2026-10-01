@@ -498,15 +498,15 @@
     const parts = [];
 
     // support block: plain flow content, above the prompt of the day (not sticky)
-    parts.push(`
-      <section class="donate">
-        <div class="donate-label">Support me by donating $SOL</div>
-        <button class="donate-addr" data-copy-text="${SOL_ADDRESS}" title="Copy address" aria-label="Copy Solana address">
-          <span class="donate-addr-text">${SOL_ADDRESS}</span>
-          <span class="donate-addr-icon">${ICONS.copy}</span>
-        </button>
-        <a class="donate-link" href="${SOL_PROFILE_URL}" target="_blank" rel="noopener">${SOL_PROFILE_URL}</a>
-      </section>`);
+    // parts.push(`
+    //   <section class="donate">
+    //     <div class="donate-label">Support me by donating $SOL</div>
+    //     <button class="donate-addr" data-copy-text="${SOL_ADDRESS}" title="Copy address" aria-label="Copy Solana address">
+    //       <span class="donate-addr-text">${SOL_ADDRESS}</span>
+    //       <span class="donate-addr-icon">${ICONS.copy}</span>
+    //     </button>
+    //     <a class="donate-link" href="${SOL_PROFILE_URL}" target="_blank" rel="noopener">${SOL_PROFILE_URL}</a>
+    //   </section>`);
 
     if (promptOfDay) {
       const today = new Date().toISOString().slice(0, 10);
